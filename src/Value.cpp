@@ -13,7 +13,7 @@ const std::string& Value::str() const {
 
 
 const std::string& Value::defaultValue() const {
-    return m_value;
+    return m_default;
 }
 
 
