@@ -24,18 +24,18 @@ class CmdLine
         std::vector<std::string> orphans;
     } m;
 
+    struct EmptyInitTagType {};
+
     void m_parse();
     CmdLine(nullptrT, int argc, char** argv);
 
 
 public:
-    static constexpr struct InitializeEmpty {} INIT_EMPTY;
+    static constexpr EmptyInitTagType EMPTY;
 
-
-public:
     CmdLine(int argc, char** argv);
     CmdLine(usize argc, char** argv);
-    explicit constexpr CmdLine(InitializeEmpty) {};
+    explicit constexpr CmdLine(decltype(EMPTY)) {};
 
     void printInfo(bool values = true, bool options = true, bool orphans = true);
 
