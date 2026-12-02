@@ -25,6 +25,8 @@ CmdLine::CmdLine(int argc, char** argv)
     : CmdLine(nullptr, argc, argv)
 {}
 
+CmdLine::CmdLine(InitializeEmpty) {}
+
 
 void CmdLine::m_parse() {
     for (usize i = 1; i < m.argc; ++i) {

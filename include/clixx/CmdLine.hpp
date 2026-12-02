@@ -27,9 +27,15 @@ class CmdLine
     void m_parse();
     CmdLine(nullptrT, int argc, char** argv);
 
+
+public:
+    static constexpr struct InitializeEmpty {} INIT_EMPTY;
+
+
 public:
     CmdLine(int argc, char** argv);
     CmdLine(usize argc, char** argv);
+    CmdLine(InitializeEmpty);
 
     void printInfo(bool values = true, bool options = true, bool orphans = true);
 
