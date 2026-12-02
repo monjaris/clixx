@@ -35,7 +35,7 @@ public:
 public:
     CmdLine(int argc, char** argv);
     CmdLine(usize argc, char** argv);
-    CmdLine(InitializeEmpty);
+    explicit constexpr CmdLine(InitializeEmpty) {};
 
     void printInfo(bool values = true, bool options = true, bool orphans = true);
 
