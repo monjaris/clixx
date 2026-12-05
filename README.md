@@ -41,7 +41,7 @@ int main(int argc, char** argv)
 
 
 # Why clixx?
-Command line parsing in C++ had many options throughout the history.. \
+Command line parsing in C++ had many options throughout its history.. \
 CLI11, cxxopts, Argh!, argparse, etc.
 
 Event though most of them are good for many kind of projects, they have problems that we should look at:
