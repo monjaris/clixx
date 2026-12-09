@@ -31,7 +31,7 @@ class CmdLine
 
 
 public:
-    static constexpr EmptyInitTagType EMPTY;
+    static constexpr EmptyInitTagType EMPTY = {};
 
     CmdLine(int argc, char** argv);
     CmdLine(usize argc, char** argv);
